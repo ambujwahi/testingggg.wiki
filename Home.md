@@ -1,5 +1,5 @@
 ### Overview
-
+<!---
 <a href="https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/wiki/Banking-Features-Repository#demographics--customer-data-home"><img src="https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/blob/banking-dag/SOI/LHAccelerators/Demographic.JPG" width="270"></a>
 <a href="https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/wiki/Banking-Features-Repository#behavioural-home"><img src="https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/blob/banking-dag/SOI/LHAccelerators/Behavioural.JPG" width="270"></a>
 <a href="https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/wiki/Banking-Features-Repository#customer-relationship-home"><img src="https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/blob/banking-dag/SOI/LHAccelerators/Bank%20Customer%20Relationship.JPG" width="270"></a>
@@ -20,7 +20,7 @@
 <a href="https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/wiki/Banking-Features-Repository#ach-transfers-home"><img src="https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/blob/banking-dag/SOI/LHAccelerators/ACH%20Transfers.JPG" width="270"></a>
 <a href="https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/wiki/Banking-Features-Repository#banking-products-home"><img src="https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/blob/banking-dag/SOI/LHAccelerators/Banking%20Products%20(Count%20%26%20Volume).JPG" width="270"></a>
 <a href="https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/wiki/Banking-Features-Repository#credit-cards-home"><img src="https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/blob/banking-dag/SOI/LHAccelerators/Credit%20Cards.JPG" width="270"></a>
-
+--->
 ### Demographics / Customer Data [[Home]](https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/wiki/Banking-Features-Repository#overview)
 
 |                              |                         |                  |                          |
