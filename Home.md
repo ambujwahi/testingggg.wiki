@@ -22,7 +22,7 @@
 <a href="https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/wiki/Banking-Features-Repository#credit-cards-home"><img src="https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/blob/banking-dag/SOI/LHAccelerators/Credit%20Cards.JPG" width="270"></a>
 --->
 ### Demographics / Customer Data [[Home]](https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/wiki/Banking-Features-Repository#overview)
-<!---
+
 |                              |                         |                  |                          |
 |------------------------------|-------------------------|------------------|--------------------------|
 | Gender                       | Inquiry Level           | Home Phone Avail | Employment Status        |
@@ -36,10 +36,10 @@
 | Year Employed At Current Job | Responsiveness Flag     | State code       | Record Status            |
 | District                     | Location                | Province         | Language Code            |
 
---->
+
 ***
 
-## Behavioural [[Home]](https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/wiki/Banking-Features-Repository#overview)
+### Behavioural [[Home]](https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/wiki/Banking-Features-Repository#overview)
 
 |                         |                      |                                |                    |
 |-------------------------|----------------------|--------------------------------|--------------------|
@@ -51,7 +51,7 @@
 
 ***
 
-# Customer Relationship [[Home]](https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/wiki/Banking-Features-Repository#overview)
+### Customer Relationship [[Home]](https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/wiki/Banking-Features-Repository#overview)
 
 |                      |                      |                         |                         |
 |----------------------|----------------------|-------------------------|-------------------------|
