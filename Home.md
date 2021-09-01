@@ -21,7 +21,7 @@
 <a href="https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/wiki/Banking-Features-Repository#banking-products-home"><img src="https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/blob/banking-dag/SOI/LHAccelerators/Banking%20Products%20(Count%20%26%20Volume).JPG" width="270"></a>
 <a href="https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/wiki/Banking-Features-Repository#credit-cards-home"><img src="https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/blob/banking-dag/SOI/LHAccelerators/Credit%20Cards.JPG" width="270"></a>
 --->
-Demographics / Customer Data [[Home]](https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/wiki/Banking-Features-Repository#overview)
+### Demographics / Customer Data [[Home]](https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/wiki/Banking-Features-Repository#overview)
 <!---
 |                              |                         |                  |                          |
 |------------------------------|-------------------------|------------------|--------------------------|
@@ -39,7 +39,7 @@ Demographics / Customer Data [[Home]](https://github.com/ITSL-Engg/IDSP-IncedoDa
 --->
 ***
 
-### Behavioural [[Home]](https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/wiki/Banking-Features-Repository#overview)
+## Behavioural [[Home]](https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/wiki/Banking-Features-Repository#overview)
 
 |                         |                      |                                |                    |
 |-------------------------|----------------------|--------------------------------|--------------------|
@@ -51,7 +51,7 @@ Demographics / Customer Data [[Home]](https://github.com/ITSL-Engg/IDSP-IncedoDa
 
 ***
 
-### Customer Relationship [[Home]](https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/wiki/Banking-Features-Repository#overview)
+# Customer Relationship [[Home]](https://github.com/ITSL-Engg/IDSP-IncedoDataSciencePlatform/wiki/Banking-Features-Repository#overview)
 
 |                      |                      |                         |                         |
 |----------------------|----------------------|-------------------------|-------------------------|
